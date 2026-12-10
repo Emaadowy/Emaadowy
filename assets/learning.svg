@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150">
+<defs><filter id="soft" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<text x="400" y="18" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" letter-spacing="4" fill="#6e7681">CURRENTLY LEARNING</text>
+<g>
+<rect x="30" y="30" width="170" height="90" rx="16" fill="#0d1117" stroke="#ffffff" stroke-opacity="0.3" filter="url(#soft)">
+<animate attributeName="stroke-opacity" values="0.2;0.7;0.2" dur="3s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="115" y="72" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="800" fill="#ffffff" filter="url(#soft)">C#</text>
+<text x="115" y="102" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#8b949e">learning<tspan>.<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></tspan><tspan>.<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3;0.8;1" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></tspan><tspan>.<animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.4;0.6;0.8;1" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></tspan></text>
+</g>
+<g>
+<rect x="220" y="30" width="170" height="90" rx="16" fill="#0d1117" stroke="#ffffff" stroke-opacity="0.3" filter="url(#soft)">
+<animate attributeName="stroke-opacity" values="0.2;0.7;0.2" dur="3s" begin="0.4s" repeatCount="indefinite"/></rect>
+<text x="305" y="72" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="800" fill="#ffffff" filter="url(#soft)">SQL</text>
+<text x="305" y="102" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#8b949e">learning<tspan>.<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="1.8s" begin="0.4s" repeatCount="indefinite"/></tspan><tspan>.<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3;0.8;1" dur="1.8s" begin="0.4s" repeatCount="indefinite"/></tspan><tspan>.<animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.4;0.6;0.8;1" dur="1.8s" begin="0.4s" repeatCount="indefinite"/></tspan></text>
+</g>
+<g>
+<rect x="410" y="30" width="170" height="90" rx="16" fill="#0d1117" stroke="#ffffff" stroke-opacity="0.3" filter="url(#soft)">
+<animate attributeName="stroke-opacity" values="0.2;0.7;0.2" dur="3s" begin="0.8s" repeatCount="indefinite"/></rect>
+<text x="495" y="72" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="800" fill="#ffffff" filter="url(#soft)">Python</text>
+<text x="495" y="102" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#8b949e">learning<tspan>.<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="1.8s" begin="0.8s" repeatCount="indefinite"/></tspan><tspan>.<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3;0.8;1" dur="1.8s" begin="0.8s" repeatCount="indefinite"/></tspan><tspan>.<animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.4;0.6;0.8;1" dur="1.8s" begin="0.8s" repeatCount="indefinite"/></tspan></text>
+</g>
+<g>
+<rect x="600" y="30" width="170" height="90" rx="16" fill="#0d1117" stroke="#ffffff" stroke-opacity="0.3" filter="url(#soft)">
+<animate attributeName="stroke-opacity" values="0.2;0.7;0.2" dur="3s" begin="1.2000000000000002s" repeatCount="indefinite"/></rect>
+<text x="685" y="72" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="800" fill="#ffffff" filter="url(#soft)">PHP</text>
+<text x="685" y="102" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#8b949e">learning<tspan>.<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.8;1" dur="1.8s" begin="1.2000000000000002s" repeatCount="indefinite"/></tspan><tspan>.<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.3;0.8;1" dur="1.8s" begin="1.2000000000000002s" repeatCount="indefinite"/></tspan><tspan>.<animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.4;0.6;0.8;1" dur="1.8s" begin="1.2000000000000002s" repeatCount="indefinite"/></tspan></text>
+</g>
+</svg>

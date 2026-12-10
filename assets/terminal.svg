@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="262" viewBox="0 0 800 262">
+<defs><filter id="soft" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="1" y="1" width="798" height="260" rx="14" fill="#0d1117" stroke="#30363d"/>
+<path d="M1,15 a14,14 0 0 1 14,-14 h770 a14,14 0 0 1 14,14 v28 h-798z" fill="#161b22"/>
+<circle cx="28" cy="22" r="6" fill="#ffffff" opacity="0.9"/><circle cx="50" cy="22" r="6" fill="#8b949e"/><circle cx="72" cy="22" r="6" fill="#484f58"/>
+<text x="400" y="27" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#8b949e">alan@github:~</text>
+<g font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="17">
+<text x="30" y="82" fill="#8b949e">const <tspan fill="#ffffff" filter="url(#soft)">alan</tspan> = {</text>
+<text x="55" y="112" fill="#8b949e">role: <tspan fill="#e6edf3">"Student developer"</tspan>,</text>
+<text x="55" y="142" fill="#8b949e">base: <tspan fill="#e6edf3">"Czestochowa, PL"</tspan>,</text>
+<text x="55" y="172" fill="#8b949e">stack: <tspan fill="#e6edf3">["C#", "SQL", "Python", "PHP"]</tspan>,</text>
+<text x="55" y="202" fill="#8b949e">status: <tspan fill="#e6edf3">"learning"</tspan>,</text>
+<text x="30" y="242" fill="#8b949e">};<tspan fill="#ffffff" filter="url(#soft)"> █<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+</g>
+</svg>
